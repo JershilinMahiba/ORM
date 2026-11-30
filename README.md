@@ -1,6 +1,6 @@
 # Ex02 Django ORM Web Application
-## Date: 
-
+## Date:30/11/2026
+## Name:Jershilin Mahiba.J
 ## AIM
 To develop a Django application to manage an online food delivery platform like Zomato/Swiggy using Object Relational Mapping (ORM).
 
@@ -30,7 +30,8 @@ Execute Django admin and create details for 10 books
 
 ## OUTPUT
 
-Include the screenshot of your admin page.
+<img width="1920" height="1057" alt="Screenshot (157)" src="https://github.com/user-attachments/assets/40f403d1-b811-4f0f-ab60-68002f53f5a4" />
+
 
 
 ## RESULT
