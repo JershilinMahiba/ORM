@@ -1,6 +1,7 @@
 # Ex02 Django ORM Web Application
 ## Date:30/11/2026
 ## Name:Jershilin Mahiba.J
+## Register No:26009503
 ## AIM
 To develop a Django application to manage an online food delivery platform like Zomato/Swiggy using Object Relational Mapping (ORM).
 
